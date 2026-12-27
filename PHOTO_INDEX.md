@@ -43,3 +43,4 @@
 
 - `reference/semi_cascade_style_reference.png` — пример желаемого направления Ginseng.
 - `reference/moyogi_style_reference.jpg` — пример желаемого направления Moclame.
+- `photos/moclame/moclame_13.jpg` — нижняя сторона питомникового горшка и дренажные отверстия; исходный файл `1000093979.jpg`.
